@@ -24,7 +24,7 @@ function App() {
     <AuthProvider>
       <GrupoProvider>
         <PageHeaderProvider>
-          <BrowserRouter>
+          <BrowserRouter basename="/alumno">
             <Routes>
               {/* Rutas públicas: sin sidebar, sin PageLayout */}
               <Route path="/login" element={<LoginPage />} />

@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/alumno/:path*", "destination": "/alumno/index.html" },
+    { "source": "/docente/:path*", "destination": "/docente/index.html" },
+    { "source": "/alumno", "destination": "/alumno/index.html" },
+    { "source": "/docente", "destination": "/docente/index.html" }
+  ]
+}

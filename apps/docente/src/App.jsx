@@ -15,31 +15,33 @@ function RutaProtegida({ children }) {
 
 export default function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Navigate to="/login" replace />} />
-      <Route path="/login" element={<LoginPage />} />
-      <Route path="/registro" element={<RoleSelectPage />} />
-      <Route path="/registro/datos" element={<RegistroDatosPage />} />
+    <BrowserRouter basename="/docente">
+      <Routes>
+        <Route path="/" element={<Navigate to="/login" replace />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/registro" element={<RoleSelectPage />} />
+        <Route path="/registro/datos" element={<RegistroDatosPage />} />
 
-      <Route
-        path="/profesor"
-        element={
-          <RutaProtegida>
-            <MisGrupos />
-          </RutaProtegida>
-        }
-      />
+        <Route
+          path="/profesor"
+          element={
+            <RutaProtegida>
+              <MisGrupos />
+            </RutaProtegida>
+          }
+        />
 
-      <Route
-        path="/mis-clases"
-        element={
-          <RutaProtegida>
-            <MisClases />
-          </RutaProtegida>
-        }
-      />
+        <Route
+          path="/mis-clases"
+          element={
+            <RutaProtegida>
+              <MisClases />
+            </RutaProtegida>
+          }
+        />
 
-      <Route path="*" element={<Navigate to="/login" replace />} />
-    </Routes>
+        <Route path="*" element={<Navigate to="/login" replace />} />
+      </Routes>
+    </BrowserRouter>
   );
 }

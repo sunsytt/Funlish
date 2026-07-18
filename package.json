@@ -1,0 +1,10 @@
+{
+  "name": "funlish-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:estudiante && npm run build:docente && npm run merge",
+    "build:estudiante": "cd apps/estudiante && npm install && npm run build",
+    "build:docente": "cd apps/docente && npm install && npm run build",
+    "merge": "node merge-dist.js"
+  }
+}
